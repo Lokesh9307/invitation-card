@@ -47,6 +47,16 @@ body {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
+.reception-scroll-runway {
+  height: var(--runway-mobile, 480dvh);
+}
+
+@media (min-width: 768px) {
+  .reception-scroll-runway {
+    height: var(--runway-desktop, 1100dvh);
+  }
+}
+
 canvas {
   display: block;
   touch-action: pan-y;

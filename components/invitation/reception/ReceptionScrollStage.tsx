@@ -1,10 +1,11 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import {
   RECEPTION_FIRST_FRAME,
   RECEPTION_FRAME_SPAN,
   RECEPTION_LAST_FRAME,
+  RECEPTION_MOBILE_SCROLL_RUNWAY_DVH,
   RECEPTION_SCROLL_RUNWAY_DVH,
   RECEPTION_SOURCE_HEIGHT,
   RECEPTION_SOURCE_WIDTH,
@@ -303,8 +304,13 @@ export function ReceptionScrollStage({ config }: ReceptionScrollStageProps) {
     >
       <div
         ref={trackRef}
-        className="relative w-full"
-        style={{ height: `${RECEPTION_SCROLL_RUNWAY_DVH}dvh` }}
+        className="reception-scroll-runway relative w-full"
+        style={
+          {
+            "--runway-mobile": `${RECEPTION_MOBILE_SCROLL_RUNWAY_DVH}dvh`,
+            "--runway-desktop": `${RECEPTION_SCROLL_RUNWAY_DVH}dvh`,
+          } as CSSProperties
+        }
       >
         <div className="sticky top-0 flex h-dvh w-full items-center justify-center overflow-hidden bg-[#efe3cf]">
           {/* Shared 9:16 portrait stage so canvas and overlay share identical coordinates */}

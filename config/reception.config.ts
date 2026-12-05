@@ -27,7 +27,7 @@ export const receptionConfig: ReceptionConfig = {
   brideName: "Payal",
   date: "28th February",
   day: "",
-  time: "6 PM onwards",
+  time: "7:30 PM onwards",
   venueName: "RAMA CELEBRATIONS",
   venueAddressLines: [
     "Rama Celebrations,",
@@ -58,6 +58,7 @@ export const RECEPTION_FRAME_DIRECTORY = "/reception-frames";
 export const RECEPTION_FRAME_CACHE_VERSION = "parchment-v2";
 
 export const RECEPTION_SCROLL_RUNWAY_DVH = 1100;
+export const RECEPTION_MOBILE_SCROLL_RUNWAY_DVH = 480;
 
 export const RECEPTION_PANEL_BOUNDS = {
   leftPercent: rawTimeline.textPanel.leftPercent, // 33.8889 (x = 183px)
@@ -72,13 +73,13 @@ export const RECEPTION_REVEAL_THRESHOLDS = {
   venueAddress: 0.64, // Group 3 (post-car): VENUE / full Nagpur address
 } as const;
 
-export const RECEPTION_CACHE_LIMITS = { mobile: 18, desktop: 48 } as const;
-export const RECEPTION_BLOB_LIMITS = { mobile: 140, desktop: 360 } as const;
+export const RECEPTION_CACHE_LIMITS = { mobile: 28, desktop: 48 } as const;
+export const RECEPTION_BLOB_LIMITS = { mobile: 200, desktop: 360 } as const;
 export const RECEPTION_PREFETCH_WINDOWS = {
-  mobile: { primary: 9, trailing: 4 },
+  mobile: { primary: 14, trailing: 5 },
   desktop: { primary: 16, trailing: 7 },
 } as const;
-export const RECEPTION_FETCH_CONCURRENCY = { mobile: 3, desktop: 4 } as const;
+export const RECEPTION_FETCH_CONCURRENCY = { mobile: 4, desktop: 4 } as const;
 export const RECEPTION_KEYFRAME_STRIDE = 16;
 
 export const RECEPTION_TIMELINE_FRAMES: readonly ReceptionTimelineFrame[] =
@@ -99,7 +100,7 @@ export function receptionFrameUrl(frame: number): string {
 export function progressToReceptionFrame(progress: number): number {
   return clamp(
     RECEPTION_FIRST_FRAME +
-      Math.round(clamp(progress, 0, 1) * RECEPTION_FRAME_SPAN),
+    Math.round(clamp(progress, 0, 1) * RECEPTION_FRAME_SPAN),
     RECEPTION_FIRST_FRAME,
     RECEPTION_LAST_FRAME,
   );
