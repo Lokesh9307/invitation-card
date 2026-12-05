@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+
+# Next.js / TypeScript build & caches
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.turbo/
+
+# Environment variables
+.env
+.env*.local
+.env.development*
+.env.production*
+
+# Logs & diagnostics
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Playwright / test outputs
+.playwright*/
+playwright-report/
+test-results/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local AI/agent tooling config
+/.agents/
+/skills-lock.json
+
+# Heavy source media, ZIP backups, staging workspaces & unused legacy assets
+*.zip
+*.mp4
+/_staging_frames/
+/_staging_golden/
+/_tmp_test/
+/keyframes/
+/media/
+/output/
+/contact_sheet_75_frames.jpg
+/build_royal_invitation.py
+/ANTIGRAVITY_RECEPTION_SCROLL_INSTRUCTIONS.md
+/public/assets/

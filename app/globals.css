@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@source "../app";
+@source "../components";
+@source "../config";
+
+:root {
+  --golden-paper: #efe3cf;
+  --golden-paper-deep: #e2d1b3;
+  --golden-sand: #d8c3a5;
+  --golden-brass: #a58a58;
+  --golden-soft: #c5ad7d;
+  --golden-ink: #49382d;
+  --golden-muted: #78634d;
+}
+
+html {
+  background-color: var(--golden-paper);
+  color: var(--golden-ink);
+  overflow-x: clip;
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--golden-paper);
+  color: var(--golden-ink);
+  font-family: var(--font-display), Georgia, serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, "Times New Roman", serif;
+}
+
+.font-script {
+  font-family: var(--font-script), "Brush Script MT", Georgia, cursive;
+}
+
+.font-cinzel {
+  font-family: var(--font-cinzel), var(--font-display), Georgia, serif;
+}
+
+.font-numeral {
+  font-family: var(--font-numeral), Georgia, "Times New Roman", serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+canvas {
+  display: block;
+  touch-action: pan-y;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
