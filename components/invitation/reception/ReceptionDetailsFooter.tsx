@@ -1,4 +1,5 @@
 import type { ReceptionConfig } from "@/config/reception.config";
+import { ShareInvitation } from "./ShareInvitation";
 import { WeddingLocationQr } from "./WeddingLocationQr";
 
 interface ReceptionDetailsFooterProps {
@@ -68,6 +69,8 @@ export function ReceptionDetailsFooter({
               <span aria-hidden="true">↗</span>
             </a>
           )}
+
+          <ShareInvitation />
 
           {onReplay && (
             <button

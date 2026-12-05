@@ -27,7 +27,7 @@ export const receptionConfig: ReceptionConfig = {
   brideName: "Payal",
   date: "28th February",
   day: "",
-  time: "7:30 PM onwards",
+  time: "6 PM onwards",
   venueName: "RAMA CELEBRATIONS",
   venueAddressLines: [
     "Rama Celebrations,",
